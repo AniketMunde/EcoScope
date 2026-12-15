@@ -4,7 +4,7 @@ EcoScope is an interactive scientific evidence explorer for the EcoAIRE screenin
 
 ## GitHub Pages
 
-**Pending deployment.** The public application URL will be added after deployment and verification. No live URL is claimed.
+[Open EcoScope on GitHub Pages](https://aniketmunde.github.io/EcoScope/).
 
 ## Scientific motivation and approach
 
