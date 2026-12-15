@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.phase1-build/
+audit/
+Research/
+tmp/
+.env
+.env.*
+.aws/
+.codex/
+.agents/
+*.pem
+*.key
+__pycache__/

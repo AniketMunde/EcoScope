@@ -1,0 +1,2 @@
+import { defineConfig } from 'vite';
+export default defineConfig({base:'./',build:{sourcemap:false,rolldownOptions:{output:{codeSplitting:{groups:[{name:'knowledge-registry',test:/data[\\/]knowledge-base\.json/,priority:30},{name:'schema-runtime',test:/node_modules[\\/]zod[\\/]/,priority:20},{name:'react-runtime',test:/node_modules[\\/](react|react-dom|scheduler)[\\/]/,priority:20}]}}}},server:{host:'127.0.0.1',port:5173,strictPort:true,fs:{deny:['**/Research/**','**/audit/**','**/.env*','**/.git/**']}},preview:{host:'127.0.0.1',port:4173,strictPort:true}});

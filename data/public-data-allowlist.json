@@ -1,0 +1,20 @@
+{
+  "purpose": "Local review of future application data boundary; not authorization to publish.",
+  "allowedFiles": [
+    "data/knowledge-base.json"
+  ],
+  "allowedContent": [
+    "bibliographic references",
+    "original candidate paraphrases",
+    "reported numerical facts with provenance",
+    "minimal factual historical classification projection"
+  ],
+  "excluded": [
+    "original PDFs/workbook/screenshots",
+    "rendered publication pages",
+    "author code and raw datasets",
+    "private logs and full workbook cells",
+    "absolute filesystem paths and local usernames"
+  ],
+  "rightsStatus": "Source-specific review recorded in docs/redistribution.md. Candidate hypothesis paraphrase and limited attributed factual classifications only; original source assets remain excluded."
+}

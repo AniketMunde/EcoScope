@@ -1,0 +1,772 @@
+{
+  "extractionSha256": "4e2270131c0168650f3530ed577d5ff85c5a68c9dd840ce34aa36e8a680d7dae",
+  "recordCount": 83,
+  "records": [
+    {
+      "oldId": "P01-design",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P01-design"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-volume",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P01-volume"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-duration",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P01-duration"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-inoculum",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P01-inoculum"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-establishment-definition",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P01-establishment-definition"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-treatments",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P01-treatments"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": [
+        "Table 1 is on PDF page 5; primary Methods page 3 retained separately."
+      ]
+    },
+    {
+      "oldId": "P01-phosphorus",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P01-phosphorus"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-establishment",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P01-establishment"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": [
+        "Split result-paragraph locator from cross-referenced figure at its actual PDF page; original extraction preserved."
+      ]
+    },
+    {
+      "oldId": "P01-foodweb-test",
+      "disposition": "merged",
+      "targetIds": [
+        "EV-P01-establishment"
+      ],
+      "reason": "Same food-web experiment and treatment comparison as establishment counts; merged to prevent counting a second independent test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-nutrient-test",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P01-nutrient-test"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-rmanova",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P01-rmanova"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-pca",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P01-pca"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-pca-variance",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P01-pca-variance"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-pca-loadings",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P01-pca-loadings"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-confounding",
+      "disposition": "included_scientific_limitation",
+      "targetIds": [
+        "OBS-P01-confounding",
+        "LIM-443fd846a90b56"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-predation",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P01-predation"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-within-LZ",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P01-within-LZ"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-figure2-biomass",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P01-figure2-biomass"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-figure2-richness",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P01-figure2-richness"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-figure1-tests",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P01-figure1-tests"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-reported-anova-F",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P01-reported-anova-F"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-successful-biomass",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P01-successful-biomass"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": [
+        "Split result-paragraph locator from cross-referenced figure at its actual PDF page; original extraction preserved."
+      ]
+    },
+    {
+      "oldId": "P01-chlorophyll-discrepancy",
+      "disposition": "included_discrepancy",
+      "targetIds": [
+        "OBS-P01-chlorophyll-discrepancy",
+        "D13"
+      ],
+      "reason": "Preserves source reporting uncertainty, not contradictory ecological evidence.",
+      "refinements": []
+    },
+    {
+      "oldId": "P01-caption-biomass",
+      "disposition": "included_discrepancy",
+      "targetIds": [
+        "OBS-P01-caption-biomass",
+        "D05"
+      ],
+      "reason": "Preserves source reporting uncertainty, not contradictory ecological evidence.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-survey",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P02-survey"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-exotic-subsets",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P02-exotic-subsets"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-site-model-subset",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P02-site-model-subset"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-model-n",
+      "disposition": "included_discrepancy",
+      "targetIds": [
+        "OBS-P02-model-n",
+        "D06"
+      ],
+      "reason": "Preserves source reporting uncertainty, not contradictory ecological evidence.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-performance",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P02-performance"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-measurements",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P02-measurements"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-models",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P02-models"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-random-effects",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P02-random-effects"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-covariates",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P02-covariates"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-model-averaging",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P02-model-averaging"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M1-native-richness",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M1-native-richness"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M2-native-richness",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M2-native-richness"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M1-native-performance",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M1-native-performance"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M2-native-performance",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M2-native-performance"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M3-native-richness",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M3-native-richness"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M5-native-richness",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M5-native-richness"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M4-native-richness",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M4-native-richness"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M3-native-performance",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M3-native-performance"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M5-native-performance",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M5-native-performance"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M4-native-performance",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M4-native-performance"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M3-interaction",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M3-interaction"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M4-interaction",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M4-interaction"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-M5-interaction",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P02-M5-interaction"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-reverse-causality",
+      "disposition": "included_scientific_limitation",
+      "targetIds": [
+        "OBS-P02-reverse-causality",
+        "LIM-fe7b6ba8dc111f"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P02-log-base",
+      "disposition": "included_discrepancy",
+      "targetIds": [
+        "OBS-P02-log-base",
+        "D07"
+      ],
+      "reason": "Preserves source reporting uncertainty, not contradictory ecological evidence.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-population",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P03-population"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-filter",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P03-filter"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-realms",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P03-realms"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-time",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P03-time"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-occurrence",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-occurrence"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-occupied-basins",
+      "disposition": "included_scientific_context",
+      "targetIds": [
+        "OBS-P03-occupied-basins"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-traits",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-traits"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-niches",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-niches"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-trees",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-trees"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-SES",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-SES"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-null-model",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-null-model"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-SES-MNND",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-SES-MNND"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-SES-MNFD",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-SES-MNFD"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-SES-MNPD",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-SES-MNPD"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-HFI",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-HFI"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-global-models",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-global-models"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-regional-models",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-regional-models"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-relative-importance",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-relative-importance"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-niche-richness",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P03-niche-richness"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-niche-occurrence",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P03-niche-occurrence"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-functional-richness",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P03-functional-richness"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-functional-occurrence",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P03-functional-occurrence"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-phylogenetic-richness",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P03-phylogenetic-richness"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-phylogenetic-occurrence",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P03-phylogenetic-occurrence"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-native-richness",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P03-native-richness"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-native-occurrence",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P03-native-occurrence"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-human-richness",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P03-human-richness"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-human-occurrence",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P03-human-occurrence"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-SEM",
+      "disposition": "included_methodological_information",
+      "targetIds": [
+        "OBS-P03-SEM"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-SEM-niche-richness",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P03-SEM-niche-richness"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-SEM-niche-occurrence",
+      "disposition": "included_empirical_evidence",
+      "targetIds": [
+        "EV-P03-SEM-niche-occurrence"
+      ],
+      "reason": "Source-supported empirical relationship, with proposition, measurement, model and context separated.",
+      "refinements": []
+    },
+    {
+      "oldId": "P03-importance-discrepancy",
+      "disposition": "included_discrepancy",
+      "targetIds": [
+        "OBS-P03-importance-discrepancy",
+        "D02"
+      ],
+      "reason": "Preserves source reporting uncertainty, not contradictory ecological evidence.",
+      "refinements": [
+        "Split result-paragraph locator from cross-referenced figure at its actual PDF page; original extraction preserved."
+      ]
+    },
+    {
+      "oldId": "P03-nearctic-discrepancy",
+      "disposition": "included_discrepancy",
+      "targetIds": [
+        "OBS-P03-nearctic-discrepancy",
+        "D03"
+      ],
+      "reason": "Preserves source reporting uncertainty, not contradictory ecological evidence.",
+      "refinements": [
+        "Split result-paragraph locator from cross-referenced figure at its actual PDF page; original extraction preserved."
+      ]
+    },
+    {
+      "oldId": "P03-causal-limitations",
+      "disposition": "included_scientific_limitation",
+      "targetIds": [
+        "OBS-P03-causal-limitations",
+        "LIM-ce6f22290d8baa"
+      ],
+      "reason": "Design, descriptive, method or limitation record; not an independent empirical BR test.",
+      "refinements": []
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "name": "ecoscope-scientific-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EcoScope scientific evidence laboratory: local React application and deterministic scientific core",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "build:core": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.app.json --noEmit",
+    "build": "npm run validate && npm run typecheck && vite build",
+    "dev": "vite --host 127.0.0.1",
+    "preview": "vite preview --host 127.0.0.1",
+    "validate": "npm run build:core && node .phase1-build/scripts/validate-knowledge.js",
+    "test": "npm run build:core && node scripts/run-scientific-tests.mjs",
+    "test:components": "npm run build:core && node scripts/run-component-tests.mjs",
+    "audit:build": "node scripts/audit-static-build.mjs",
+    "check": "npm test && npm run test:components && npm run build && npm run audit:build"
+  },
+  "dependencies": {
+    "zod": "4.6.7",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "typescript": "5.9.3",
+    "vite": "8.4.2",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@playwright/test": "1.66.0",
+    "@testing-library/react": "16.3.3",
+    "@testing-library/dom": "10.4.2",
+    "jsdom": "31.3.0",
+    "@axe-core/playwright": "4.14.1"
+  }
+}
