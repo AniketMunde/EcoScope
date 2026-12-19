@@ -9,11 +9,14 @@ test.afterEach(async({page})=>{expect(await page.evaluate(()=>document.documentE
 test('default scientific question, definitions, contribution and four findings are accessible',async({page},info)=>{
  const errors:string[]=[];page.on('pageerror',e=>errors.push(e.message));await page.goto('');await expect(page.locator('h1')).toHaveText(question);
  await expect(page.getByText('The same hypothesis can become different scientific questions.',{exact:true})).toBeVisible();
+ await expect(page.locator('.story-hypothesis')).toBeVisible();expect(await page.locator('.story-hypothesis').evaluate(el=>el.closest('details')===null)).toBe(true);
+ if(info.project.name==='mobile')for(const el of [page.locator('h1'),page.locator('.story-lead'),page.getByRole('button',{name:'Read the four findings',exact:true})])expect(await el.evaluate(node=>node.getBoundingClientRect().bottom<=innerHeight),'question, insight and primary action fit the first mobile screen').toBe(true);
  await page.screenshot({path:`${shots}/overview-${info.project.name}.png`});
  await page.getByRole('button',{name:'Read the four findings',exact:true}).click();await expect(page.locator('#story-findings')).toBeFocused();
  await expect(page.getByRole('heading',{name:'Four findings. Four reasons to inspect the question.'})).toBeVisible();
  await expect(page.locator('#story-findings')).toContainText('4/8');await expect(page.locator('#story-findings')).toContainText('0/16');
  await expect(page.locator('#story-findings')).toContainText('+0.24');await expect(page.locator('#story-findings')).toContainText('−0.15');
+ await expect(page.getByRole('heading',{name:'Nutrient context modifies the reported relationship.',exact:true})).toBeVisible();await expect(page.locator('.story-nutrient-schematic')).toContainText('No fitted predictions, observed nutrient values, effect magnitudes or intervention forecast.');
  await expect(page.getByRole('heading',{name:'How EcoScope works',exact:true})).toBeVisible();expect(errors).toEqual([]);
  if(info.project.name==='desktop'){await page.locator('#story-findings').screenshot({path:`${shots}/findings.png`});await page.locator('#story-method').screenshot({path:`${shots}/method.png`});await page.locator('#story-synthesis').screenshot({path:`${shots}/synthesis.png`});}
 });
@@ -22,6 +25,7 @@ test('Overview finding opens the preserved default comparison and returns to the
  await expect(page.getByRole('article',{name:'Evidence A'})).toContainText('+0.24');await expect(page.getByRole('article',{name:'Evidence B'})).toContainText('−0.15');
  if(info.project.name==='desktop')await page.locator('.evidence-lanes').screenshot({path:`${shots}/comparison.png`});
  await page.getByRole('button',{name:'Source A',exact:false}).click();await expect(page.getByRole('dialog')).toContainText('R_native_quadrat');
+ const notebook=page.getByRole('dialog');await expect(notebook.getByText('Candidate annotation, with AI assistance.',{exact:true})).toBeVisible();await expect(notebook.getByText(/Recorded verification method: Accepted Phase 0/)).not.toBeVisible();await notebook.getByText('Technical source identifier & original check record',{exact:true}).click();await expect(notebook.getByText(/Recorded verification method: Accepted Phase 0/)).toBeVisible();
  const link=page.url();await page.reload();await expect(page.getByRole('dialog')).toContainText('86');expect(page.url()).toBe(link);
  await expect(page.locator('h1')).toContainText('What, precisely');if(info.project.name==='desktop')await page.screenshot({path:`${shots}/source.png`});
  await page.keyboard.press('Escape');await expect(page.getByRole('dialog')).toHaveCount(0);await overview(page);

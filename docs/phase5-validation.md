@@ -16,12 +16,18 @@ Focused source review reopened Dzialowski's establishment methods/results (PDF p
 | --- | --- |
 | Before presentation changes | 107 portable scientific + 16 component tests passed; registry/type/build/static checks passed. |
 | Revised scientific suite | 112 passed; includes five meaningful story/provenance/navigation checks. |
-| Revised component suite | 19 passed; includes three Overview behavior/source checks. |
+| Original Phase 5 component run | 19 passed; includes three Overview behavior/source checks. |
 | Production browser journeys | 20 passed, zero failed/skipped; Chrome, desktop 1440×1000 and mobile 375×812 emulation. |
 | Accessibility | Four Overview axe scans (light/dark × two viewports), zero violations in tested states; keyboard entry, focus visibility, source close/focus return, matrix keyboard reachability, numeric slider alternative, reduced motion, 320px reflow and 200% root text scaling exercised. |
 | Source/core protection | Registry, scientific contracts/rules and methodology hash checked against the approved release. Original PDFs/workbook/private audits remain outside the candidate repository. |
 
 The 244-test development baseline is historical accepted evidence, not a claim that those 244 tests were rerun in Phase 5. The public suite excludes protected-source and historical audit checks. Automated/agent-operated journeys are not independent human usability studies or accessibility certification.
+
+### Final presentation refinement
+
+The approved attributed hypothesis paraphrase is visible without expansion. Answer-oriented finding headings retain study-specific scope and limitations. Fan's two outcome associations are explained before registry-derived coefficients, with direction-only arrows in separate panels. A qualitative nutrient schematic follows the publication's explicit negative-to-positive description (results, PDF page 6/printed 86; Figure 4b, PDF page 9/printed 89). It has no numerical axes, fitted predictions, observed nutrient values, effect magnitudes or intervention forecast. The advanced Context Lens is preserved. Friendly annotation, verification, sample-size and prediction-assessment labels leave original classification codes and source-check text available in expandable details; the underlying expert classifications are unchanged.
+
+Targeted refinement verification passed **17 scientific, 20 component and 20 production-browser tests**, zero failed/skipped. The scientific subset covers narrative provenance and existing advanced-context safeguards; the earlier full 112-test scientific result remains historical Phase 5 evidence. Registry validation, type checking, production build and final static boundary audit passed. The browser build hashes stayed unchanged throughout the run. At 375×812 the question, central insight and primary action fit within the initial viewport; 320px reflow, 200% root text scaling and four light/dark axe scans passed. Six affected screenshots were refreshed and visually inspected; unchanged captures were retained. No dependency installation, full scientific re-audit or new performance campaign was repeated. Existing manual browser/device limitations below still apply.
 
 A clean export of tracked public source passed lockfile installation (`npm ci --ignore-scripts --no-audit --no-fund`), `npm run check` and the 20-case production browser suite without original research materials. Registry validation, type checking, production build and static-output boundary checks passed. The browser runner recorded unchanged production asset hashes throughout the final run. An initial clean browser run exposed a screenshot locator that expected an SVG rather than the Atlas HTML workspace; correcting that test locator yielded 20 passed, zero failed/skipped. No application or scientific expectation was changed to accommodate that test failure.
 
@@ -54,4 +60,4 @@ Candidate review (without instruction from the developer):
 
 The curated README uses six screenshots. Eleven final captures cover the requested Overview, findings, synthesis, pipeline, comparison, Atlas, laboratory, exact source, mobile exploration and dark theme. They show application content only; original source pages are not redistributed. The published methodology remains byte-for-byte unchanged.
 
-**Recommendation: CONDITIONAL GO**, pending candidate review and explicit release approval. No new public action or submission email is authorized by this report.
+**Recommendation: GO for release approval** following acceptance of the Overview direction and completion of the targeted refinement. No confirmed technical release blocker remains; the manual browser/device limitations above are still unverified. Explicit approval is required before pushing or deploying this revision. No new public action or submission email is authorized by this report.

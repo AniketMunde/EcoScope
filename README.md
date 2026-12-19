@@ -98,7 +98,7 @@ npm run test:browser
 npm run check
 ```
 
-The accepted development baseline has **244 passing tests**, including historical private-source and browser checks; those 244 were not rerun in Phase 5. Phase 5 executed the portable public suite: 112 scientific tests, 19 component tests and 20 targeted Chrome browser cases. [Validation notes](docs/public-validation.md) describe the distinction. [GitHub Pages preparation](docs/github-pages.md) documents the manual deployment workflow.
+The accepted development baseline has **244 passing tests**, including historical private-source and browser checks; those 244 were not rerun in Phase 5. The portable suite contains 112 scientific tests, 20 component tests and 20 targeted Chrome browser cases. Phase 5's full scientific run passed all 112; the final presentation refinement reran 17 relevant scientific tests, all 20 component tests and all 20 browser cases successfully. [Validation notes](docs/public-validation.md) describe the distinction. [GitHub Pages preparation](docs/github-pages.md) documents the manual deployment workflow.
 
 ## Scientific limitations
 

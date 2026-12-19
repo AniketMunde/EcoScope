@@ -84,6 +84,10 @@ test('Overview exposes the ecological question, candidate contribution and prese
  assert(v.getByRole('heading',{name:/Does biodiversity protect freshwater ecosystems/}));
  assert(v.getByRole('heading',{name:'How EcoScope works',exact:true}));
  assert(v.container.textContent.includes(kb.hypotheses[0]!.definitionParaphrase));
+ assert.equal(v.getByText(kb.hypotheses[0]!.definitionParaphrase,{exact:true}).closest('details'),null);
+ for(const name of ['Native community structure matters for establishment.','Different invasion measurements produce different findings.','Species richness and community performance are distinct concepts.','Nutrient context modifies the reported relationship.'])assert(v.getByRole('heading',{name,exact:true}));
+ assert(v.container.textContent.includes('Qualitative schematic of the reported direction change'));
+ assert(v.container.textContent.includes('No fitted predictions, observed nutrient values, effect magnitudes or intervention forecast.'));
  assert(v.container.textContent.includes('ChatGPT and Codex'));assert(v.container.textContent.includes('No LLM runs in the application'));
 });
 test('Overview actions enter the actual scientific comparison and environmental record',()=>{
@@ -95,4 +99,16 @@ test('Overview exact source actions resolve the actual primary locator',()=>{
  const opened:string[]=[];const v=render(h(Overview,{state:parseHash(''),navigate:()=>{},onSource:(id:string)=>opened.push(id)}));
  fireEvent.click(v.getByRole('button',{name:/Inspect richness source/}));const source=kb.sourceLocations.find(s=>s.id===opened[0])!;
  assert.equal(source.pdfPage,6);assert.equal(source.printedPage,'86');assert.equal(source.table,'2');assert.equal(source.row,'R_native_quadrat');
+ fireEvent.click(v.getByRole('button',{name:/Inspect Figure 4b source/}));const figure=kb.sourceLocations.find(s=>s.id===opened[1])!;assert.equal(figure.figure,'4');assert.equal(figure.panel,'b');assert.equal(figure.pdfPage,9);
+});
+
+test('Comparison labels explain source checks and prediction stance while preserving recorded codes',()=>{
+ const v=render(h(EvidenceLane,{id:'EV-P02-M3-native-richness',side:'A',onSource:()=>{}}));
+ assert(v.container.textContent.includes('Evidence runs against the tested prediction'));
+ assert(v.container.textContent.includes('Exact model sample size unavailable'));
+ fireEvent.click(v.getByText('Measurement & model details',{exact:true}));
+ assert(v.container.textContent.includes('Candidate annotation, with AI assistance'));
+ assert(v.container.textContent.includes('Checked against the original publication'));
+ assert(v.getByText(/Stance: contradicts\. Verification: verified\. Annotation: candidate_ai_assisted/).closest('details'));
+ cleanup();const supported=render(h(EvidenceLane,{id:'EV-P02-M5-native-richness',side:'B',onSource:()=>{}}));assert(supported.container.textContent.includes('Evidence consistent with the tested prediction'));
 });
