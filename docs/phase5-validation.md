@@ -23,9 +23,11 @@ Focused source review reopened Dzialowski's establishment methods/results (PDF p
 
 The 244-test development baseline is historical accepted evidence, not a claim that those 244 tests were rerun in Phase 5. The public suite excludes protected-source and historical audit checks. Automated/agent-operated journeys are not independent human usability studies or accessibility certification.
 
+A clean export of tracked public source passed lockfile installation (`npm ci --ignore-scripts --no-audit --no-fund`), `npm run check` and the 20-case production browser suite without original research materials. Registry validation, type checking, production build and static-output boundary checks passed. The browser runner recorded unchanged production asset hashes throughout the final run. An initial clean browser run exposed a screenshot locator that expected an SVG rather than the Atlas HTML workspace; correcting that test locator yielded 20 passed, zero failed/skipped. No application or scientific expectation was changed to accommodate that test failure.
+
 ## Performance investigation
 
-Thirty fresh-context cold/same-context-repeat samples, three per condition: approved baseline local Observe/Compare, candidate local Overview/Compare, and unchanged public Observe. Cache cleared and disabled for cold loads; repeat enables cache, but local responses remain `no-store`. Chrome 158, Node 24, unthrottled loopback/public HTTPS, 1440×1000. Timing includes document/asset loading, heading and scientific-content readiness, fonts and two animation frames.
+Thirty fresh-context cold/same-context-repeat samples, three per condition: approved baseline local Observe/Compare, candidate local Overview/Compare, and unchanged public Observe. Cache cleared and disabled for cold loads; repeat enables cache, but local responses remain `no-store`. Chrome 158, Node 24, unthrottled loopback/public HTTPS, 1440×1000. Timing includes document/asset loading, heading and scientific-content readiness, fonts and two animation frames. These measurements precede the final minor wording and reading-guide placement refinements; raw evidence records the measured build hashes, rather than treating those samples as timings of the final byte-identical build.
 
 | Build/view | Cold median readiness | Repeat median | n each |
 | --- | ---: | ---: | ---: |

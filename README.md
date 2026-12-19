@@ -30,7 +30,7 @@ Publication years above are issue years; the first two articles appeared online 
 ## Main findings
 
 - Reduced native communities had 4/8 experimental establishments; the two ambient-community groups had 0/16 combined. Richness and biomass changed jointly.
-- Fan reports native-richness associations of +0.24 with exotic richness and ?0.15 with emergent/free-floating exotic biomass. These concern separate outcomes and model scales.
+- Fan reports native-richness associations of +0.24 with exotic richness and −0.15 with emergent/free-floating exotic biomass. These concern separate outcomes and model scales.
 - Species richness, biomass/coverage performance and environmental niche differentiation are distinct concepts. Tian reports positive native-richness and negative environmental niche-differentiation associations with non-native occurrence; unverified exact coefficients stay unavailable.
 - Environmental interactions qualify an association. Educational coefficient algebra is not an ecological prediction.
 
@@ -38,7 +38,7 @@ These candidate/AI-assisted interpretations do not establish a universal ecologi
 
 ## Explore
 
-- **Overview:** the question, study selection, findings, source-backed synthesis, H?O?C?E example, candidate contribution and research entry points.
+- **Overview:** the question, study selection, findings, source-backed synthesis, H–O–C–E example, candidate contribution and research entry points.
 
 - **Observe:** hypothesis overview, scientific evidence atlas, concept coverage and study pathways.
 - **Compare:** pairwise reasoning, three-study overview, scientific filters and precise source inspection.
@@ -87,7 +87,7 @@ npm run audit:build
 node scripts/serve-preview.mjs
 ```
 
-Open `http://127.0.0.1:4173/ecoscope/#/observe`. The preview prefix is a local test fixture; the deployed repository name may differ.
+Open `http://127.0.0.1:4173/ecoscope/#/overview`. The preview prefix is a local test fixture; the deployed repository name may differ.
 
 Public checks require no original PDFs, workbook or restricted datasets. The optional browser suite requires an installed Google Chrome and tests the production build:
 
@@ -98,7 +98,7 @@ npm run test:browser
 npm run check
 ```
 
-The accepted development baseline has **244 passing tests**. Phase 5 separately executes 112 portable scientific tests, 19 component tests and 20 targeted Chrome browser cases. That total includes private-source and browser checks; it is not the count of the smaller public suite. [Validation notes](docs/public-validation.md) describe the distinction. [GitHub Pages preparation](docs/github-pages.md) documents the manual deployment workflow.
+The accepted development baseline has **244 passing tests**, including historical private-source and browser checks; those 244 were not rerun in Phase 5. Phase 5 executed the portable public suite: 112 scientific tests, 19 component tests and 20 targeted Chrome browser cases. [Validation notes](docs/public-validation.md) describe the distinction. [GitHub Pages preparation](docs/github-pages.md) documents the manual deployment workflow.
 
 ## Scientific limitations
 

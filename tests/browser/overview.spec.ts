@@ -20,7 +20,7 @@ test('default scientific question, definitions, contribution and four findings a
 test('Overview finding opens the preserved default comparison and returns to the story',async({page},info)=>{
  await page.goto('');await page.getByRole('button',{name:'Compare these outcomes',exact:true}).click();
  await expect(page.getByRole('article',{name:'Evidence A'})).toContainText('+0.24');await expect(page.getByRole('article',{name:'Evidence B'})).toContainText('−0.15');
- if(info.project.name==='desktop')await page.screenshot({path:`${shots}/comparison.png`});
+ if(info.project.name==='desktop')await page.locator('.evidence-lanes').screenshot({path:`${shots}/comparison.png`});
  await page.getByRole('button',{name:'Source A',exact:false}).click();await expect(page.getByRole('dialog')).toContainText('R_native_quadrat');
  const link=page.url();await page.reload();await expect(page.getByRole('dialog')).toContainText('86');expect(page.url()).toBe(link);
  await expect(page.locator('h1')).toContainText('What, precisely');if(info.project.name==='desktop')await page.screenshot({path:`${shots}/source.png`});
