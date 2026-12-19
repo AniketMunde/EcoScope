@@ -1,6 +1,6 @@
 # Phase 5 evaluator experience and validation
 
-19 December 2026. **Local candidate revision; not pushed or deployed.** The current public application remains the approved release. The scientific comparison engine, registry, schemas and approved one-page methodology are preserved.
+Historical Phase 5 validation record, 19 December 2026. **Phase 5 was published and deployed** at `456f6896553ff61e36b26e085c6707a5fbda3335`, followed by README-only `3f88de3`. [Workflow 50509909476](https://github.com/AniketMunde/EcoScope/actions/runs/50509909476) succeeded. The newer Publication Library revision is local and awaits separate approval; see [current validation](public-validation.md). The scientific comparison engine, registry, schemas and approved one-page methodology remain preserved.
 
 ## Presentation architecture
 
@@ -58,6 +58,6 @@ Candidate review (without instruction from the developer):
 5. Identify which scientific observations belong to the authors and which curation/software contributions belong to the candidate project.
 6. Use keyboard only, native 200% browser zoom, and a real mobile device/screen reader if available. Record confusion, clipping or focus loss rather than assuming success.
 
-The curated README uses six screenshots. Eleven final captures cover the requested Overview, findings, synthesis, pipeline, comparison, Atlas, laboratory, exact source, mobile exploration and dark theme. They show application content only; original source pages are not redistributed. The published methodology remains byte-for-byte unchanged.
+At Phase 5 publication the README used six screenshots. Eleven Phase 5 captures cover the requested Overview, findings, synthesis, pipeline, comparison, Atlas, laboratory, exact source, mobile exploration and dark theme. They show application content only; original source pages are not redistributed. The published methodology remains byte-for-byte unchanged.
 
-**Recommendation: GO for release approval** following acceptance of the Overview direction and completion of the targeted refinement. No confirmed technical release blocker remains; the manual browser/device limitations above are still unverified. Explicit approval is required before pushing or deploying this revision. No new public action or submission email is authorized by this report.
+**Historical recommendation: GO; Phase 5 publication was subsequently approved and completed.** The manual browser/device limitations above remain unverified. The current publication-access revision requires its own explicit push/deployment approval. No submission email has been sent.

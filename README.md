@@ -1,85 +1,86 @@
 # EcoScope
 
-EcoScope is an interactive scientific evidence explorer for the EcoAIRE screening task (Ref. 44/2026). It compares how three freshwater studies interpret, measure and test the **Biotic Resistance Hypothesis**: whether native biodiversity limits invasion by non-native species.
+**[Explore EcoScope](https://aniketmunde.github.io/EcoScope/)** · [One-page methodology](docs/methodology.pdf) · [Screening compliance](docs/screening-compliance.md)
 
+EcoScope is a static, interactive scientific evidence explorer for the EcoAIRE screening task (Ref. 44/2026). It compares how three freshwater publications interpret, measure and investigate the **Biotic Resistance Hypothesis**.
 
-**Does biodiversity protect freshwater ecosystems from biological invasion?** EcoScope follows one hypothesis through three deliberately contrasting studies: a plankton experiment, a plant survey and a global fish analysis. The candidate project makes their questions, measurements, context and source-level qualifications inspectable.
+The live application is the accepted Phase 5 release. The Publication Library and access improvements in this local revision await explicit approval and deployment.
 
-The scientific Overview and advanced research workspaces are available at the GitHub Pages URL below.
+## Research question and motivation
 
-## GitHub Pages
+**Does biodiversity protect freshwater ecosystems from biological invasion?** Under biotic resistance, increasing biodiversity is expected to lower susceptibility to non-native invasion (candidate paraphrase after [Hi Knowledge](https://www.hi-knowledge.org/), 2020).
 
-[Open EcoScope on GitHub Pages](https://aniketmunde.github.io/EcoScope/).
+Similar terminology can conceal different ecological questions. Species counts, biomass and niche differentiation are distinct concepts; establishment, non-native richness and biomass are distinct outcomes. Understanding these differences helps assess which conclusions the evidence supports before treating different findings as scientific disagreement.
 
-## Scientific motivation and approach
+## Why these three publications?
 
-Similar terminology can conceal different ecological questions. Native richness, biomass and niche differentiation are distinct constructs; establishment, non-native richness and biomass are distinct outcomes. EcoScope makes those differences inspectable rather than pooling incompatible results.
+Selection was purposive: contrasting organisms, designs, concepts, outcomes and scales make semantic comparisons informative. These three studies are not a systematic review or interchangeable experiments.
 
-The **H–O–C–E** framework links hypothesis formulation, operationalization, ecological context and evidence. Expert annotations remain separate from candidate annotations. Deterministic rules compare constructs, measurements, outcomes, designs, model specifications and context, returning an explanation with source references. Effect signs alone do not establish scientific agreement or contradiction.
+| Publication | Organism / design | Explanatory concepts | Invasion outcomes | Main insight | Principal limitation |
+| --- | --- | --- | --- | --- | --- |
+| Dzialowski et al. (2007) | Zooplankton / controlled mesocosms | Native community structure, richness and biomass | Experimental establishment | Establishment differed between community treatments | Richness and biomass changed jointly; their individual effects are not isolated |
+| Fan et al. (2025) | Aquatic plants / observational survey | Native richness, biomass/coverage performance, environmental interactions | Exotic richness and biomass of specified life forms | Different outcomes and explanatory concepts yield different associations | Associations are observational; coefficients from different models are not a common effect scale |
+| Tian et al. (2026) | Freshwater fish / global river-basin analysis | Richness; environmental, functional and phylogenetic differentiation | Non-native richness and occurrence | Richness and niche differentiation represent distinct explanatory ideas | Regional/model scope matters; unverified exact estimates remain unavailable |
 
-Read the [one-page methodology](docs/methodology.pdf) ([text](docs/methodology.md)).
+The selected Dzialowski study has an original expert-workbook annotation. Additional source-linked annotations are candidate work with AI assistance; historical expert classifications do not validate every candidate interpretation.
 
-## Publications
+## H–O–C–E and contribution
 
-1. Dzialowski, A. R., Lennon, J. T. & Smith, V. H. (2007). *Food web structure provides biotic resistance against plankton invasion attempts.* Biological Invasions **9**, 257–267. [DOI: 10.1007/s10530-006-9030-8](https://doi.org/10.1007/s10530-006-9030-8).
-2. Fan, S. et al. (2025). *Interplay between native plant performance and environment shapes resistance to aquatic plant invasion.* Journal of Ecology **113**, 81–93. [DOI: 10.1111/1365-2745.14439](https://doi.org/10.1111/1365-2745.14439).
-3. Tian, C. et al. (2026). *Niche Differentiation of Native Species Promotes Biotic Resistance to Invasion in Freshwater Fishes Worldwide.* Global Change Biology **32**, e70905. [DOI: 10.1111/gcb.70905](https://doi.org/10.1111/gcb.70905).
+**H** links the hypothesis formulation; **O** records how concepts become measurements; **C** preserves ecological context and research design; **E** records the reported evidence and its qualifications.
 
-Publication years above are issue years; the first two articles appeared online in 2006 and 2024 respectively. Hypothesis and historical expert-label attribution: [Hi Knowledge](https://www.hi-knowledge.org/).
+EcoScope transforms heterogeneous findings into a structured, provenance-aware representation. Its deterministic comparison engine distinguishes scientific concepts, operational measurements, contexts and inferential designs before interpreting evidential alignment. The candidate project curated the records, designed the comparison rules and built the interface, with AI assistance. Publication authors supply the ecological findings; EcoScope makes their meanings and source references inspectable.
 
 ## Main findings
 
-- Reduced native communities had 4/8 experimental establishments; the two ambient-community groups had 0/16 combined. Richness and biomass changed jointly.
-- Fan reports native-richness associations of +0.24 with exotic richness and −0.15 with emergent/free-floating exotic biomass. These concern separate outcomes and model scales.
-- Species richness, biomass/coverage performance and environmental niche differentiation are distinct concepts. Tian reports positive native-richness and negative environmental niche-differentiation associations with non-native occurrence; unverified exact coefficients stay unavailable.
-- Environmental interactions qualify an association. Educational coefficient algebra is not an ecological prediction.
-
-These candidate/AI-assisted interpretations do not establish a universal ecological law, directly contradictory effects or a pooled estimate. Every finding leads to its source and detailed evidence.
+- Dzialowski reports establishment in 4/8 reduced-community tanks versus 0/16 across two ambient-community groups. Native richness and biomass changed together.
+- Fan reports native-richness associations of +0.24 with exotic richness and −0.15 with emergent/free-floating exotic biomass: different outcomes and models, not directly contradictory effects.
+- Native species richness and community performance are distinct concepts. Tian reports positive native-richness and negative environmental niche-differentiation associations with non-native occurrence; unknown coefficients remain unknown.
+- Nutrient context modifies Fan's reported native-richness/submerged-exotic-biomass association. The qualitative schematic and advanced algebra illustration are not ecological forecasts or intervention effects.
 
 ## Explore
 
-- **Overview:** the question, study selection, findings, source-backed synthesis, H–O–C–E example, candidate contribution and research entry points.
+- **Overview:** research question, study selection, findings, synthesis and candidate contribution.
+- **Observe:** hypothesis prism, Evidence Atlas, concept coverage and study pathways.
+- **Compare:** pairwise H–O–C–E reasoning and three-publication comparisons.
+- **Context:** experimental, environmental and regional evidence, with typed inference safeguards.
+- **Sources:** Publication Library, original-paper access, precise source locations, reporting discrepancies and expert/candidate provenance.
 
-- **Observe:** hypothesis overview, scientific evidence atlas, concept coverage and study pathways.
-- **Compare:** pairwise reasoning, three-study overview, scientific filters and precise source inspection.
-- **Context:** experimental, environmental and regional evidence, typed inference pathways and cross-study context.
-- **Sources:** source locations, reporting discrepancies, annotation provenance and the downloadable normalized registry.
+Source Notebook links retain page, figure/table and row/column references. Hash URLs preserve selections and deep links. Publication links open externally on demand; no paper is downloaded when Overview starts.
 
-Hash URLs retain selections and support deep links. Light/dark presentation, keyboard controls and responsive layouts are included.
+## Interface screenshots
 
-## Screenshots
-
-Actual Phase 5 production-browser captures. The [validation notes](docs/phase5-validation.md) describe their conditions and limitations.
+Actual production-preview captures; publication-access views are prepared locally, not yet deployed. [Validation scope](docs/public-validation.md) distinguishes new checks from historical results.
 
 ![Scientific Overview](docs/screenshots/phase5/overview-desktop.png)
-![Four source-linked findings](docs/screenshots/phase5/findings.png)
-![Cross-publication synthesis](docs/screenshots/phase5/synthesis.png)
+![Source-linked findings](docs/screenshots/phase5/findings.png)
+![Detailed scientific comparison](docs/screenshots/phase5/comparison.png)
 ![How EcoScope works](docs/screenshots/phase5/method.png)
-![Precise source inspection](docs/screenshots/phase5/source.png)
-![Mobile Overview](docs/screenshots/phase5/overview-mobile.png)
+![Publication Library](docs/screenshots/publication-access/library-desktop.png)
+![Source Notebook with original-publication access](docs/screenshots/publication-access/source-notebook.png)
+![Mobile publication access](docs/screenshots/publication-access/library-mobile.png)
 
-## Architecture and data
+## Architecture and scientific materials
 
-React and Vite provide a static TypeScript application. A Zod schema validates the normalized JSON knowledge base; the scientific domain modules run independently of React. No backend, account, runtime LLM or private research download is required.
+React, TypeScript and Vite produce a static application. Zod validates the normalized scientific registry; framework-independent domain modules implement deterministic reasoning. There is no backend, account, API credential, runtime LLM or private research dependency.
 
-- `src/`: application, source inspector and deterministic scientific modules.
-- `data/knowledge-base.json`: candidate-processed H–O–C–E records, numerical facts, provenance and limitations.
+- `src/`: application, scientific domain modules and publication-access metadata.
+- `data/knowledge-base.json`: 41 evidence records, numerical facts, provenance and scientific limitations.
 - `data/extraction-crosswalk.json`: disposition of the 83 earlier extraction identifiers.
-- `schemas/`: authoritative TypeScript contract and generated JSON Schema.
-- `tests/`: portable scientific and component tests.
+- `schemas/`: typed contract and generated JSON Schema.
+- `tests/`: portable scientific, component and production-browser tests.
 
-See [architecture](docs/public-architecture.md), [validation scope](docs/public-validation.md), [redistribution review](docs/redistribution.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
+Publication-access metadata is separate from empirical evidence. See [architecture](docs/public-architecture.md), [redistribution](docs/redistribution.md), [third-party notices](THIRD_PARTY_NOTICES.md) and [deployment/submission instructions](docs/github-pages.md).
 
-## Install, run and test
+## Install and reproduce
 
-Use **Node.js 24** and npm. From the repository root:
+Use **Node.js 24** and npm:
 
 ```sh
 npm ci --ignore-scripts
 npm run dev
 ```
 
-Open the Vite URL printed in the terminal. For a production build and repository-prefix preview:
+For a production preview:
 
 ```sh
 npm run build
@@ -87,27 +88,35 @@ npm run audit:build
 node scripts/serve-preview.mjs
 ```
 
-Open `http://127.0.0.1:4173/ecoscope/#/overview`. The preview prefix is a local test fixture; the deployed repository name may differ.
-
-Public checks require no original PDFs, workbook or restricted datasets. The optional browser suite requires an installed Google Chrome and tests the production build:
+Open `http://127.0.0.1:4173/ecoscope/#/overview`. Relative assets support the deployed `/EcoScope/` path; the lowercase local prefix is a test fixture.
 
 ```sh
-npm test
-npm run test:components
-npm run test:browser
 npm run check
+npm run test:browser
 ```
 
-The accepted development baseline has **244 passing tests**, including historical private-source and browser checks; those 244 were not rerun in Phase 5. The portable suite contains 112 scientific tests, 20 component tests and 20 targeted Chrome browser cases. Phase 5's full scientific run passed all 112; the final presentation refinement reran 17 relevant scientific tests, all 20 component tests and all 20 browser cases successfully. [Validation notes](docs/public-validation.md) describe the distinction. [GitHub Pages preparation](docs/github-pages.md) documents the manual deployment workflow.
+`check` runs portable scientific/component tests, registry validation, type checking, build and static audit. Individual commands are `npm test` and `npm run test:components`. Browser tests additionally require installed Google Chrome and a production build. No original PDFs, workbook or author datasets are required.
 
-## Scientific limitations
+## Validation
 
-Three purposively selected studies do not form a systematic review or meta-analysis. The 41 evidence records are not independent experiments. Observational associations, reported SEM paths and experimental interventions support different inferences. Missing sample sizes or model details remain unknown; nonsignificance is not proof of no effect. Reported discrepancies are preserved rather than silently resolved. Source verification does not reproduce the authors' models or establish independent expert consensus. Illustrative conditional calculations are not new empirical results.
+The historical accepted development baseline is 244 tests; it was not rerun here. Phase 5 passed 112 portable scientific tests, then 20 component and 20 targeted browser cases. This publication-access revision passed 116 scientific and 22 component tests, plus six focused desktop/mobile browser cases. Existing dependencies were reused; a fresh installation was not repeated. The earlier clean lockfile install and Pages build remain recorded in [validation notes](docs/public-validation.md). Automated checks are not independent human usability studies or accessibility certification.
 
-## AI assistance
+## Publications and original access
 
-**ChatGPT and Codex assisted** scientific extraction, semantic normalization, source checking, implementation, tests, documentation and release preparation. Candidate/AI-assisted interpretations are labeled and are not represented as original expert annotations. The candidate remains responsible for scientific interpretation and submission review. The application does not call an AI service at runtime.
+1. Dzialowski, A. R., Lennon, J. T. & Smith, V. H. (2007). *Food web structure provides biotic resistance against plankton invasion attempts.* Biological Invasions **9**, 257–267. [DOI](https://doi.org/10.1007/s10530-006-9030-8) · [External author-hosted PDF](https://lennonlab.github.io/assets/publications/Dzialowski_etal_2007.pdf). Anonymous PDF access verified; rehosting permission unverified.
+2. Fan, S. et al. (2025). *Interplay between native plant performance and environment shapes resistance to aquatic plant invasion.* Journal of Ecology **113**, 81–93. [DOI](https://doi.org/10.1111/1365-2745.14439) · [Publisher full text](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2745.14439) · [Dryad dataset](https://doi.org/10.5061/dryad.3j9kd51tz).
+3. Tian, C. et al. (2026). *Niche Differentiation of Native Species Promotes Biotic Resistance to Invasion in Freshwater Fishes Worldwide.* Global Change Biology **32**, e70905. [DOI](https://doi.org/10.1111/gcb.70905) · [Publisher PDF](https://onlinelibrary.wiley.com/doi/pdf/10.1111/gcb.70905) · [Figshare data/code](https://doi.org/10.6084/m9.figshare.30000667).
 
-## Redistribution
+Wiley access may require a subscription or platform access checks; anonymous full-text requests returned 403 during verification. DOI resolution or a dataset record does not establish free article access or rehosting rights. Supporting materials are linked, not redistributed. The first two publication years are issue years; online publication began in 2006 and 2024 respectively.
 
-Original research PDFs, the expert workbook, author code/data and private audit logs are excluded. The public scientific materials consist of attributed candidate paraphrases, reported facts and source pointers. The hypothesis text is an attributed candidate paraphrase. The limited historical factual labels retain expert provenance; the project-authored CC0 data statement and its scope are documented in the [rights review](docs/redistribution.md). No blanket licence is claimed for third-party publications or source assets.
+## Methodology and limitations
+
+Read the approved [one-page methodology](docs/methodology.pdf) ([text](docs/methodology.md)), unchanged by the publication-access work.
+
+Three purposively selected studies are not a meta-analysis. Evidence records may share samples and models. Association and SEM paths do not independently establish intervention effects; covariance is not a directed causal path. Nonsignificance does not establish no effect. Source verification does not reproduce authors' statistical models or establish independent expert consensus. Unknown sample sizes, estimates and discrepancies remain explicit; educational calculations are not new empirical results.
+
+## AI assistance and redistribution
+
+**ChatGPT and Codex assisted** extraction, semantic normalization, source checking, software, tests, documentation and release preparation. Candidate/AI-assisted interpretations remain distinct from historical expert annotations. The candidate is responsible for interpretation and submission review; the application calls no AI service at runtime.
+
+No original research PDF is rehosted: no explicit licence for the supplied publisher versions was established. The task PDF, original workbook, author code/data, source captures, private notes/logs and credentials remain excluded. Public scientific materials are attributed candidate paraphrases, reported facts, precise references and the approved limited historical factual projection. [Rights decisions and exact PDF hashes](docs/redistribution.md) distinguish access from redistribution; no blanket licence covers third-party publications.

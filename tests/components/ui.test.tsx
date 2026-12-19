@@ -20,6 +20,21 @@ import { SourceAccountComparison } from '../../src/components/SourceAccountCompa
 import { Historical } from '../../src/features/observe/Historical';
 afterEach(()=>cleanup());
 
+const {Publications}=require('../../src/features/sources/Publications');
+const {PublicationLinks}=require('../../src/components/PublicationLinks');
+test('Publication Library shows all three titles, access distinctions, DOI fallbacks and safe external actions',()=>{
+ const v=render(h(Publications));assert.equal(v.getAllByRole('article').length,3);
+ for(const p of kb.publications){assert(v.getByRole('heading',{name:p.title,exact:true}));assert.equal(v.getByRole('link',{name:'DOI: '+p.doi+' ↗'}).getAttribute('href'),'https://doi.org/'+p.doi);}
+ assert.equal(v.getAllByRole('link',{name:/Read original paper/}).length,3);
+ for(const a of v.container.querySelectorAll('a')){assert.equal(a.target,'_blank');assert(a.rel.includes('noopener'));assert(a.rel.includes('noreferrer'));}
+ assert(v.container.textContent.includes('External author-hosted PDF'));assert(v.container.textContent.includes('access may require a subscription'));assert.equal(v.container.querySelectorAll('iframe,embed,object,img').length,0);
+});
+test('Publication actions expose a page fragment only for the matching extraction version',()=>{
+ const v=render(h(PublicationLinks,{publicationId:'P01',pdfPage:5}));assert(v.getByRole('link',{name:/Open PDF at referenced page/}).href.endsWith('#page=5'));
+ cleanup();const other=render(h(PublicationLinks,{publicationId:'P03',pdfPage:6}));assert.equal(other.queryByRole('link',{name:/Open PDF at referenced page/}),null);
+ cleanup();const historical=render(h(PublicationLinks,{publicationId:'Hi-Knowledge',pdfPage:1}));assert.equal(historical.container.textContent,'');
+});
+
 const {Experimental}=require('../../src/features/context/Experimental');
 const {Environment}=require('../../src/features/context/Environment');
 const {Inference}=require('../../src/features/context/Inference');
@@ -37,7 +52,7 @@ test('Covariance inspection retains a nondirectional visual and source semantics
  const v=render(h(advancedHarness(Inference,'#/context?study=P03&contextView=inference&inferenceType=reported_covariance')));assert(v.getByText('Nondirectional / no arrow'));assert.equal(v.container.querySelector('.typed-connection path[marker-end]'),null);fireEvent.click(v.getByRole('button',{name:/Source node/}));assert(v.getByRole('complementary',{name:'Relationship inspection'}).textContent.includes('Phylogenetic'));
 });
 test('Integrity selection exposes preserved source accounts, scientific fields and resolution state',()=>{
- const v=render(h(advancedHarness(Sources,'#/sources')));fireEvent.click(v.getByRole('button',{name:'D07',exact:true}));const panel=v.getByRole('region',{name:'Selected source integrity issue'});assert(panel.textContent.includes('Main text log(x+1)'));assert(panel.textContent.includes('Application impact'));assert(panel.textContent.includes('Verification:'));assert(v.getByRole('button',{name:'Compare D07 reporting accounts'}));
+ const v=render(h(advancedHarness(Sources,'#/sources?sourceView=integrity')));fireEvent.click(v.getByRole('button',{name:'D07',exact:true}));const panel=v.getByRole('region',{name:'Selected source integrity issue'});assert(panel.textContent.includes('Main text log(x+1)'));assert(panel.textContent.includes('Application impact'));assert(panel.textContent.includes('Verification:'));assert(v.getByRole('button',{name:'Compare D07 reporting accounts'}));
 });
 test('Three-study findings are available before expanding scientific methods and populations',()=>{
  const v=render(h(advancedHarness(ThreeStudy,'#/compare?mode=three')));assert.equal(v.getAllByRole('button',{name:'Investigate pairwise'}).length,3);const details=v.container.querySelector('details.study-methods');assert(details&&!details.open);fireEvent.click(v.getByText('Compare scientific definitions, contexts & methods'));assert(details.open);assert(v.getByText('24 tanks; three food webs x two phosphorus levels x four replicates'));

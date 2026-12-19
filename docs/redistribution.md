@@ -22,7 +22,7 @@ The [historical citation/contributions page](https://v2020.hi-knowledge.org/cita
 | --- | --- |
 | Candidate application, schemas, paraphrases and documentation | Included as candidate/AI-assisted work. No outbound blanket software or data licence selected. |
 | Normalized registry and extraction identifier crosswalk | Included: candidate paraphrases, reported numerical facts, bibliographic metadata, minimal historical factual projection and precise source references. |
-| Five existing application screenshots | Included; no publisher figures or original website/workbook reproductions. Old quotation capture excluded. |
+| Curated application screenshots | Included; no publisher figures or original website/workbook reproductions. Five unreferenced pre-Overview captures removed in the local access revision; the superseded quotation remains excluded. |
 | Source PDFs, task PDF, original Excel, author code/data, source captures, private extracts/logs | Excluded. No licence is inferred from access or assignment instructions. |
 | npm packages | Installed from the lockfile, not vendored. Original React, React DOM, Scheduler and Zod MIT notices remain under `licenses/`; see the third-party notices. |
 
@@ -30,4 +30,36 @@ Publication references: [Dzialowski](https://doi.org/10.1007/s10530-006-9030-8),
 
 The scientific-data allowlist applies to the runtime registry payload; the exact public repository manifest separately identifies code, schemas, tests, crosswalk, notices, documentation and screenshots. Synthetic negative privacy-test paths do not identify actual local files.
 
-**Publication checkpoint:** candidate approval of this reviewed file set and limited reuse assessment is required before Git initialization, repository creation, push or deployment. Nothing has been published.
+**Publication status:** the limited reuse assessment above was approved for the original public release. Phase 5 is publicly deployed at `456f689`, followed by README-only `3f88de3`. The publication-access and documentation changes described below are prepared locally and require new explicit approval before push or deployment. The private workspace is never a publication root.
+
+## Original-publication access decisions — 19 December 2026
+
+The exact three supplied PDFs were inspected for identity, authors, DOI, issue/version, copyright and licence notices. All are typeset publisher versions of record. None contains an established Creative Commons or other grant permitting this project to redistribute that exact PDF. No original publication PDF is included in this repository or production output; no `public/publications/` files or PDF build-audit exceptions were added. Public availability, author hosting, author-held copyright, metadata software licences and the screening task are not treated as redistribution permission.
+
+| Paper / supplied version | Rights evidence and classification | Application access |
+| --- | --- | --- |
+| P01: Dzialowski, Lennon & Smith; Biological Invasions 9, 257–267 (2007), 11-page publisher version; copyright Springer Science+Business Media B.V. 2006 | [Publisher record](https://link.springer.com/article/10.1007/s10530-006-9030-8) identifies subscription content and a permissions route. **Public external copy, rehosting permission unverified.** No explicit redistribution licence found in supplied copy. | [Author-hosted PDF](https://lennonlab.github.io/assets/publications/Dzialowski_etal_2007.pdf), HTTP 200 without authentication; exact SHA matches the extraction copy. [DOI fallback](https://doi.org/10.1007/s10530-006-9030-8). |
+| P02: Fan et al.; Journal of Ecology 113, 81–93 (2025), 13-page publisher version; article copyright 2024 The Author(s), journal copyright 2024 British Ecological Society | Copyright ownership alone does not grant public copying. No exact-version redistribution licence established; Wiley's sharing terms apply. **Publisher-hosted access potentially requiring subscription; redistribution unresolved.** | [Publisher full text](https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2745.14439) and [DOI](https://doi.org/10.1111/1365-2745.14439). Anonymous requests returned 403; free full text was not verified. |
+| P03: Tian et al.; Global Change Biology 32(5), e70905 (2026), 14-page publisher version; copyright 2026 John Wiley & Sons Ltd. | No exact-version redistribution licence established; Wiley's sharing terms apply. A PDF-producer software licence is not an article licence. **Publisher-hosted access potentially requiring subscription; redistribution unresolved.** | [Publisher PDF](https://onlinelibrary.wiley.com/doi/pdf/10.1111/gcb.70905) and [DOI](https://doi.org/10.1111/gcb.70905). Anonymous requests returned 403; free full text was not verified. |
+
+Supplied-copy SHA-256 values (identity records, **not permission grants**):
+
+- P01: `232d7d78d118cca3de7a990d1e80f3d0411b76e4f6aabc1712feea3c4eb34360`.
+- P02: `ad4bd134a47c6d4a0af12b8b13cbd139c05b121783008f52ac5c1ff07766eb87`.
+- P03: `0a9e0352c590627dc3ee13246f5da2003286303a3c56e57b4f53cc5e55274978`.
+
+**Public filenames for original papers: none.** These copies remain private. No figure, source-page screenshot, third-party illustration or original dataset is reproduced by the access enhancement. Third-party exceptions are not assumed cleared; any later rehosting would require its own exact-version permission and attribution review.
+
+### Authoritative conditions and link verification
+
+[Wiley's Article Sharing Policy](https://authors.wiley.com/author-resources/Journal-Authors/Promotion/article-sharing-policy.html) distinguishes submitted/accepted manuscripts from final versions of record. It does not generally permit public posting of final articles without agreement or applicable Gold Open Access rights. [Wiley's Terms of Use](https://onlinelibrary.wiley.com/terms-of-use) distinguish personal/research use from wider distribution. No agreement or embedded OA grant was established for these supplied P02/P03 versions. A 403 can reflect platform controls rather than subscription status, so the interface says access *may* require a subscription and makes no guaranteed-free-access claim.
+
+Publisher-deposited Crossref metadata for [P02](https://api.crossref.org/works/10.1111/1365-2745.14439) and [P03](https://api.crossref.org/works/10.1111/gcb.70905) identifies Wiley's terms-and-conditions URL for the version of record, not a Creative Commons grant. P03 additionally lists a text/data-mining licence; that is not treated as public PDF redistribution permission.
+
+[Springer Nature's access guidance](https://support.springernature.com/en/support/solutions/articles/6000127545-online-access-to-my-published-article) describes institutional/pay-per-view access and hosted sharing links; it does not itself grant this project permission to rehost P01. Linking the author's existing PDF does not claim that its public availability authorizes further distribution.
+
+The P01 author-hosted bytes matched the private extraction copy, so `#page=N` uses its verified one-based PDF index (for example PDF page 5 is printed page 261). The fragment is a viewer hint, not a cross-browser promise. No page fragment is added to P02/P03 because their accessible online PDF version/pagination could not be verified anonymously. Historical hypothesis/workbook sources retain their own references.
+
+[Fan's Dryad record](https://datadryad.org/dataset/doi%3A10.5061/dryad.3j9kd51tz) returned 200 and identifies the matching title/authors. [Tian's Figshare record](https://doi.org/10.6084/m9.figshare.30000667) is corroborated by the [official article API](https://api.figshare.com/v2/articles/30000667), which returned 200 with the matching title and DOI; the landing-page request returned 202. The API supplied no populated licence field. These are supporting-material links only: their contents are not downloaded into the release, their licences do not license the papers, and no new reproduction of the authors' models is claimed.
+
+**Remaining rights uncertainty:** permission to rehost each supplied publisher PDF is unverified. All three are excluded, so that uncertainty does not expose protected reproductions in the proposed public files or block a screening submission with correct links and precise source references. The approved Hi Knowledge factual-reuse assessment and third-party package notices remain intact.
