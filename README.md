@@ -5,7 +5,7 @@ EcoScope is an interactive scientific evidence explorer for the EcoAIRE screenin
 
 **Does biodiversity protect freshwater ecosystems from biological invasion?** EcoScope follows one hypothesis through three deliberately contrasting studies: a plankton experiment, a plant survey and a global fish analysis. The candidate project makes their questions, measurements, context and source-level qualifications inspectable.
 
-The Overview revision in this branch is prepared for candidate review and has not been deployed. The URL below remains the approved public release until publication approval.
+The scientific Overview and advanced research workspaces are available at the GitHub Pages URL below.
 
 ## GitHub Pages
 
