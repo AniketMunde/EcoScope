@@ -12,3 +12,5 @@ tmp/
 *.pem
 *.key
 __pycache__/
+test-results/
+playwright-report/

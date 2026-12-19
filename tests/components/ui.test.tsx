@@ -61,7 +61,7 @@ test('Hash state preserves pair, study, filters, formulation and precise source 
  const s=parseHash('#/compare?scenario=E&study=P03&filter=significant&source=SL-BR-definition');assert.equal(s.left,'EV-P02-M1-native-richness');const next=parseHash(hashFor(s,{route:'sources'}));assert.equal(next.route,'sources');assert.equal(next.source,'SL-BR-definition');assert.equal(next.left,s.left);assert.equal(next.filter,'significant');assert.equal(next.publication,'P03');
 });
 test('Malformed routes and unavailable scientific records recover to valid selections',()=>{
- const s=parseHash('#/admin?left=made-up&right=unknown&source=private.pdf');assert(s.recovered);assert.equal(s.route,'observe');assert.equal(s.source,null);assert.equal(s.left,'EV-P02-M3-native-richness');assert.equal(s.right,'EV-P02-M5-native-richness');
+ const s=parseHash('#/admin?left=made-up&right=unknown&source=private.pdf');assert(s.recovered);assert.equal(s.route,'overview');assert.equal(s.source,null);assert.equal(s.left,'EV-P02-M3-native-richness');assert.equal(s.right,'EV-P02-M5-native-richness');
 });
 test('Numerical display preserves a single sign and p-value inequality',()=>{
  assert.equal(estimateLabel('EV-P02-M3-native-richness'),'+0.24');assert.equal(estimateLabel('EV-P02-M5-native-richness'),'−0.15');assert.equal(pValueLabel({value:.001,operator:'<',originalRepresentation:'<0.001'}),'p <0.001');assert.equal(pValueLabel({value:1,operator:'=',originalRepresentation:'1.0'}),'p = 1.0');assert.equal(pValueLabel({value:null,operator:null,originalRepresentation:null}),null);
@@ -77,3 +77,22 @@ test('Historical hierarchy preserves separate source accounts, branch units and 
  const v=render(h(Historical,{state:parseHash(''),navigate:()=>{},onSource:()=>{}}));assert(v.getByRole('heading',{name:'Historical hierarchy & expert annotation'}));assert(v.container.textContent.includes('155'));assert(v.container.textContent.includes('154'));assert.equal(v.container.querySelectorAll('.hierarchy-branches article').length,9);assert(v.container.textContent.includes('Supported'));assert(v.container.textContent.includes('non-exclusive branch'));
 });
 
+
+const { Overview }=require('../../src/features/overview/Overview');
+test('Overview exposes the ecological question, candidate contribution and preserved hypothesis paraphrase',()=>{
+ const v=render(h(Overview,{state:parseHash(''),navigate:()=>{},onSource:()=>{}}));
+ assert(v.getByRole('heading',{name:/Does biodiversity protect freshwater ecosystems/}));
+ assert(v.getByRole('heading',{name:'How EcoScope works',exact:true}));
+ assert(v.container.textContent.includes(kb.hypotheses[0]!.definitionParaphrase));
+ assert(v.container.textContent.includes('ChatGPT and Codex'));assert(v.container.textContent.includes('No LLM runs in the application'));
+});
+test('Overview actions enter the actual scientific comparison and environmental record',()=>{
+ const patches:any[]=[];const v=render(h(Overview,{state:parseHash(''),navigate:(p:any)=>patches.push(p),onSource:()=>{}}));
+ fireEvent.click(v.getByRole('button',{name:'Compare these outcomes',exact:true}));assert.equal(patches.at(-1).left,'EV-P02-M3-native-richness');assert.equal(patches.at(-1).right,'EV-P02-M5-native-richness');
+ fireEvent.click(v.getByRole('button',{name:'Open Environmental Context Lens',exact:true}));assert.equal(patches.at(-1).interaction,'EV-P02-M4-interaction');assert.equal(patches.at(-1).z,0);
+});
+test('Overview exact source actions resolve the actual primary locator',()=>{
+ const opened:string[]=[];const v=render(h(Overview,{state:parseHash(''),navigate:()=>{},onSource:(id:string)=>opened.push(id)}));
+ fireEvent.click(v.getByRole('button',{name:/Inspect richness source/}));const source=kb.sourceLocations.find(s=>s.id===opened[0])!;
+ assert.equal(source.pdfPage,6);assert.equal(source.printedPage,'86');assert.equal(source.table,'2');assert.equal(source.row,'R_native_quadrat');
+});

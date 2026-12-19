@@ -1,7 +1,7 @@
 import type { AppState } from './state';
 // Navigation narrative; scientific facts remain in the knowledge registry.
 export const trailSteps:Array<{title:string;description:string;target:Partial<AppState>}>= [
- {title:'The official parent hypothesis',description:'Begin with Biotic Resistance, then distinguish the official historical hierarchy from study-specific formulations.',target:{route:'observe',observeView:'overview'}},
+ {title:'The question before the coefficients',description:'Start with the freshwater question, then follow a finding into the detailed research workspace. This optional trail can be exited and resumed during this session.',target:{route:'overview'}},
  {title:'Why these three studies?',description:'Compare experimental communities, plant survey models and fish macroecology without reducing a whole paper to one verdict.',target:{route:'compare',compareView:'three'}},
  {title:'When the invasion outcome changes',description:'Follow native richness into two distinct Fan outcomes; opposite signs do not establish direct contradiction.',target:{route:'compare',compareView:'pair',left:'EV-P02-M3-native-richness',right:'EV-P02-M5-native-richness'}},
  {title:'When the explanatory construct changes',description:'Native richness and composite plant performance are distinct concepts, not different units of one measurement.',target:{route:'compare',compareView:'pair',left:'EV-P02-M3-native-richness',right:'EV-P02-M3-native-performance'}},

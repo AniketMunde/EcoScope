@@ -15,6 +15,7 @@
     "validate": "npm run build:core && node .phase1-build/scripts/validate-knowledge.js",
     "test": "npm run build:core && node scripts/run-scientific-tests.mjs",
     "test:components": "npm run build:core && node scripts/run-component-tests.mjs",
+    "test:browser": "node scripts/run-browser-tests.mjs",
     "audit:build": "node scripts/audit-static-build.mjs",
     "check": "npm test && npm run test:components && npm run build && npm run audit:build"
   },

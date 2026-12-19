@@ -4,4 +4,5 @@ import { App } from './App';
 import '../styles/global.css';
 import '../styles/exploration.css';
 import '../styles/advanced.css';
+import '../styles/story.css';
 createRoot(document.getElementById('root')!).render(<StrictMode><App/></StrictMode>);

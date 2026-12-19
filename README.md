@@ -2,6 +2,11 @@
 
 EcoScope is an interactive scientific evidence explorer for the EcoAIRE screening task (Ref. 44/2026). It compares how three freshwater studies interpret, measure and test the **Biotic Resistance Hypothesis**: whether native biodiversity limits invasion by non-native species.
 
+
+**Does biodiversity protect freshwater ecosystems from biological invasion?** EcoScope follows one hypothesis through three deliberately contrasting studies: a plankton experiment, a plant survey and a global fish analysis. The candidate project makes their questions, measurements, context and source-level qualifications inspectable.
+
+The Overview revision in this branch is prepared for candidate review and has not been deployed. The URL below remains the approved public release until publication approval.
+
 ## GitHub Pages
 
 [Open EcoScope on GitHub Pages](https://aniketmunde.github.io/EcoScope/).
@@ -22,7 +27,18 @@ Read the [one-page methodology](docs/methodology.pdf) ([text](docs/methodology.m
 
 Publication years above are issue years; the first two articles appeared online in 2006 and 2024 respectively. Hypothesis and historical expert-label attribution: [Hi Knowledge](https://www.hi-knowledge.org/).
 
+## Main findings
+
+- Reduced native communities had 4/8 experimental establishments; the two ambient-community groups had 0/16 combined. Richness and biomass changed jointly.
+- Fan reports native-richness associations of +0.24 with exotic richness and ?0.15 with emergent/free-floating exotic biomass. These concern separate outcomes and model scales.
+- Species richness, biomass/coverage performance and environmental niche differentiation are distinct concepts. Tian reports positive native-richness and negative environmental niche-differentiation associations with non-native occurrence; unverified exact coefficients stay unavailable.
+- Environmental interactions qualify an association. Educational coefficient algebra is not an ecological prediction.
+
+These candidate/AI-assisted interpretations do not establish a universal ecological law, directly contradictory effects or a pooled estimate. Every finding leads to its source and detailed evidence.
+
 ## Explore
+
+- **Overview:** the question, study selection, findings, source-backed synthesis, H?O?C?E example, candidate contribution and research entry points.
 
 - **Observe:** hypothesis overview, scientific evidence atlas, concept coverage and study pathways.
 - **Compare:** pairwise reasoning, three-study overview, scientific filters and precise source inspection.
@@ -33,13 +49,14 @@ Hash URLs retain selections and support deep links. Light/dark presentation, key
 
 ## Screenshots
 
-Existing application captures; no publisher figures are reproduced.
+Actual Phase 5 production-browser captures. The [validation notes](docs/phase5-validation.md) describe their conditions and limitations.
 
-![Scientific evidence atlas](docs/screenshots/atlas-1440.png)
-![Three-publication comparison](docs/screenshots/three-refined-1440.png)
-![Environmental context](docs/screenshots/environmental-1440.png)
-![Source integrity inspector](docs/screenshots/integrity-1440.png)
-![Mobile environmental context](docs/screenshots/environmental-375.png)
+![Scientific Overview](docs/screenshots/phase5/overview-desktop.png)
+![Four source-linked findings](docs/screenshots/phase5/findings.png)
+![Cross-publication synthesis](docs/screenshots/phase5/synthesis.png)
+![How EcoScope works](docs/screenshots/phase5/method.png)
+![Precise source inspection](docs/screenshots/phase5/source.png)
+![Mobile Overview](docs/screenshots/phase5/overview-mobile.png)
 
 ## Architecture and data
 
@@ -72,15 +89,16 @@ node scripts/serve-preview.mjs
 
 Open `http://127.0.0.1:4173/ecoscope/#/observe`. The preview prefix is a local test fixture; the deployed repository name may differ.
 
-Public checks require no original PDFs, workbook or restricted datasets:
+Public checks require no original PDFs, workbook or restricted datasets. The optional browser suite requires an installed Google Chrome and tests the production build:
 
 ```sh
 npm test
 npm run test:components
+npm run test:browser
 npm run check
 ```
 
-The accepted development baseline has **244 passing tests**. That total includes private-source and browser checks; it is not the count of the smaller public suite. [Validation notes](docs/public-validation.md) describe the distinction. [GitHub Pages preparation](docs/github-pages.md) documents the manual deployment workflow.
+The accepted development baseline has **244 passing tests**. Phase 5 separately executes 112 portable scientific tests, 19 component tests and 20 targeted Chrome browser cases. That total includes private-source and browser checks; it is not the count of the smaller public suite. [Validation notes](docs/public-validation.md) describe the distinction. [GitHub Pages preparation](docs/github-pages.md) documents the manual deployment workflow.
 
 ## Scientific limitations
 

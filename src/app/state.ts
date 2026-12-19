@@ -4,7 +4,7 @@ import { inferenceRelationships,relationshipGrammar } from '../domain/inference'
 export type AdvancedState={contextView:'lab'|'inference'|'across';expMode:'evidence'|'design';nutrient:'overall'|'low'|'high';interaction:string;z:number;fishRealm:string;fishOutcome:'richness'|'occurrence';inferenceType:string;inferenceModel:string;relationship:string|null;inferenceFocus:'edge'|'from'|'to';issue:string;sourceView:'integrity'|'locations'|'claims'|'annotation'};
 export const advancedDefaults:AdvancedState={contextView:'lab',expMode:'evidence',nutrient:'overall',interaction:'EV-P02-M4-interaction',z:0,fishRealm:'global',fishOutcome:'richness',inferenceType:'all',inferenceModel:'all',relationship:null,inferenceFocus:'edge',issue:'D02',sourceView:'integrity'};
 const advancedOptions:Record<string,string[]>={contextView:['lab','inference','across'],expMode:['evidence','design'],nutrient:['overall','low','high'],interaction:kb.evidence.filter(e=>e.publicationId==='P02'&&e.coefficientRole==='interaction').map(e=>e.id),fishRealm:['global',...kb.contexts.filter(c=>c.publicationId==='P03'&&c.realm.value).map(c=>c.realm.value!)],fishOutcome:['richness','occurrence'],inferenceType:['all',...Object.keys(relationshipGrammar)],inferenceModel:['all',...kb.models.map(m=>m.id)],inferenceFocus:['edge','from','to'],issue:kb.discrepancies.map(d=>d.id),sourceView:['integrity','locations','claims','annotation']};
-export const routes=['observe','compare','context','sources'] as const;
+export const routes=['overview','observe','compare','context','sources'] as const;
 export type Route=typeof routes[number];
 export type AppState=AdvancedState&{route:Route;publication:string;left:string;right:string;source:string|null;filter:string;formulation:string|null;recovered:boolean;
  observeView:'overview'|'atlas'|'matrix'|'history';compareView:'pair'|'three';evidence:string|null;concept:string;matrixPublication:string;node:string|null;
@@ -12,7 +12,7 @@ export type AppState=AdvancedState&{route:Route;publication:string;left:string;r
 const validEvidence=(id:string|null)=>!!id&&(kb.evidence.some(x=>x.id===id)||kb.observations.some(x=>x.id===id&&x.kind==='source_account'));
 export function parseHash(hash:string):AppState {
  const [path,query]=hash.replace(/^#\/?/,'').split('?');const p=new URLSearchParams(query);
- const knownRoute=routes.includes(path as Route),route=knownRoute?path as Route:'observe';
+ const knownRoute=routes.includes(path as Route),route=knownRoute?path as Route:'overview';
  const selection=researchSelections.find(s=>s.id===p.get('scenario'))??researchSelections[0];
  const left=p.get('left'),right=p.get('right'),source=p.get('source'),publication=p.get('study'),filter=p.get('filter'),formulation=p.get('formulation');
  const evidence=p.get('evidence'),concept=p.get('concept'),node=p.get('node'),view=p.get('view'),mode=p.get('mode');
