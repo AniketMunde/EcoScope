@@ -22,7 +22,7 @@ The [historical citation/contributions page](https://v2020.hi-knowledge.org/cita
 | --- | --- |
 | Candidate application, schemas, paraphrases and documentation | Included as candidate/AI-assisted work. No outbound blanket software or data licence selected. |
 | Normalized registry and extraction identifier crosswalk | Included: candidate paraphrases, reported numerical facts, bibliographic metadata, minimal historical factual projection and precise source references. |
-| Curated application screenshots | Included; no publisher figures or original website/workbook reproductions. Five unreferenced pre-Overview captures removed in the local access revision; the superseded quotation remains excluded. |
+| Curated application screenshots | Included; no publisher figures or original website/workbook reproductions. Five unreferenced pre-Overview captures removed in the publication-access release; the superseded quotation remains excluded. |
 | Source PDFs, task PDF, original Excel, author code/data, source captures, private extracts/logs | Excluded. No licence is inferred from access or assignment instructions. |
 | npm packages | Installed from the lockfile, not vendored. Original React, React DOM, Scheduler and Zod MIT notices remain under `licenses/`; see the third-party notices. |
 
@@ -30,7 +30,7 @@ Publication references: [Dzialowski](https://doi.org/10.1007/s10530-006-9030-8),
 
 The scientific-data allowlist applies to the runtime registry payload; the exact public repository manifest separately identifies code, schemas, tests, crosswalk, notices, documentation and screenshots. Synthetic negative privacy-test paths do not identify actual local files.
 
-**Publication status:** the limited reuse assessment above was approved for the original public release. Phase 5 is publicly deployed at `456f689`, followed by README-only `3f88de3`. The publication-access and documentation changes described below are prepared locally and require new explicit approval before push or deployment. The private workspace is never a publication root.
+**Publication status:** the limited reuse assessment above was approved for the original public release. Prior Phase 5 application `456f689` and README-only `3f88de3` remain preserved. The final publication-access release was explicitly approved and deployed at `8dbb21fe88763324c4bb0497ebed319aa2afeb14` by [successful workflow 50604308814](https://github.com/AniketMunde/EcoScope/actions/runs/50604308814), with anonymous verification on 20 December 2026. No original research PDFs were uploaded. The private workspace is never a publication root.
 
 ## Original-publication access decisions — 19 December 2026
 

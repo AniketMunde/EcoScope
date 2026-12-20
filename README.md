@@ -4,7 +4,7 @@
 
 EcoScope is a static, interactive scientific evidence explorer for the EcoAIRE screening task (Ref. 44/2026). It compares how three freshwater publications interpret, measure and investigate the **Biotic Resistance Hypothesis**.
 
-The live application is the accepted Phase 5 release. The Publication Library and access improvements in this local revision await explicit approval and deployment.
+The approved Publication Library and source-access improvements are live at the application link above.
 
 ## Research question and motivation
 
@@ -49,7 +49,7 @@ Source Notebook links retain page, figure/table and row/column references. Hash 
 
 ## Interface screenshots
 
-Actual production-preview captures; publication-access views are prepared locally, not yet deployed. [Validation scope](docs/public-validation.md) distinguishes new checks from historical results.
+Actual captures from the validated production preview; the same approved application revision is now deployed. [Validation scope](docs/public-validation.md) distinguishes new checks from historical results.
 
 ![Scientific Overview](docs/screenshots/phase5/overview-desktop.png)
 ![Source-linked findings](docs/screenshots/phase5/findings.png)

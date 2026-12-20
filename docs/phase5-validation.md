@@ -1,6 +1,6 @@
 # Phase 5 evaluator experience and validation
 
-Historical Phase 5 validation record, 19 December 2026. **Phase 5 was published and deployed** at `456f6896553ff61e36b26e085c6707a5fbda3335`, followed by README-only `3f88de3`. [Workflow 50509909476](https://github.com/AniketMunde/EcoScope/actions/runs/50509909476) succeeded. The newer Publication Library revision is local and awaits separate approval; see [current validation](public-validation.md). The scientific comparison engine, registry, schemas and approved one-page methodology remain preserved.
+Historical Phase 5 validation record, 19 December 2026. **Phase 5 was published and deployed** at `456f6896553ff61e36b26e085c6707a5fbda3335`, followed by README-only `3f88de3`. [Workflow 50509909476](https://github.com/AniketMunde/EcoScope/actions/runs/50509909476) succeeded. The Publication Library revision was subsequently approved and deployed at `8dbb21fe88763324c4bb0497ebed319aa2afeb14` on 20 December 2026; see [current validation](public-validation.md). The scientific comparison engine, registry, schemas and approved one-page methodology remain preserved.
 
 ## Presentation architecture
 
@@ -60,4 +60,4 @@ Candidate review (without instruction from the developer):
 
 At Phase 5 publication the README used six screenshots. Eleven Phase 5 captures cover the requested Overview, findings, synthesis, pipeline, comparison, Atlas, laboratory, exact source, mobile exploration and dark theme. They show application content only; original source pages are not redistributed. The published methodology remains byte-for-byte unchanged.
 
-**Historical recommendation: GO; Phase 5 publication was subsequently approved and completed.** The manual browser/device limitations above remain unverified. The current publication-access revision requires its own explicit push/deployment approval. No submission email has been sent.
+**Historical recommendation: GO; Phase 5 publication was subsequently approved and completed.** The manual browser/device limitations above remain unverified. The publication-access revision was separately approved, published and anonymously verified on 20 December 2026. No submission email has been sent.
